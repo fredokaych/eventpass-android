@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EventPass</string>
+    <string name="tagline">Every event. One seamless check-in.</string>
+
+    <!-- Common actions -->
+    <string name="action_back">Back</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_search">Search</string>
+    <string name="action_scan_again">Scan next ticket</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_tickets">My tickets</string>
+    <string name="nav_check_in">Check-in</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_event_image">Event photo</string>
+    <string name="cd_qr_code">Your ticket QR code</string>
+    <string name="cd_logo">EventPass logo</string>
+    <string name="cd_clear_search">Clear search</string>
+</resources>

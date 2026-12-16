@@ -1,0 +1,20 @@
+# Gradle build output and caches
+.gradle/
+build/
+app/build/
+.kotlin/
+
+# IDE files
+.idea/
+*.iml
+.local.properties
+
+# Secrets and signing material - never commit these
+secrets.properties
+keystore.properties
+*.jks
+*.keystore
+
+# OS files
+.DS_Store
+Thumbs.db
